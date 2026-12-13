@@ -1,7 +1,7 @@
 
 import { useEffect, useState } from 'react';
 
-const API_URL = 'http://localhost:3000/api/fabricantes';
+const API_URL = 'https://tenis-wampiss-api.onrender.com/api/fabricantes';
 
 export default function Fabricantes() {
   const [fabricantes, setFabricantes] = useState([]);
